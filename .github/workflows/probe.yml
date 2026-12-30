@@ -1,0 +1,10 @@
+name: runner probe
+on: push
+jobs:
+  probe:
+    runs-on: macos-26
+    steps:
+      - run: |
+          echo "hello from macos-26"
+          sw_vers
+          ls /Applications | grep -i xcode | head
